@@ -1,5 +1,4 @@
 [user]
 	email = [PERSONAL EMAIL]
-	signingkey = ~/.ssh/id_ed25519_personal
-[core]
-	sshCommand = ssh -i ~/.ssh/id_ed25519_personal -o IdentitiesOnly=yes
+[include]
+	path = ~/.gitconfig-local-personal

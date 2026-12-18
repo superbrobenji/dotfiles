@@ -17,6 +17,9 @@
 [commit]
 	gpgsign = true
 
+[include]
+	path = ~/.gitconfig-local
+
 [includeIf "gitdir:~/projects/personal/"]
 	path = ~/.gitconfig-personal
 
